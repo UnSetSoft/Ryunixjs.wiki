@@ -1,5 +1,3 @@
-## Errors
-
 ### CRA
 
 #### Spawn
