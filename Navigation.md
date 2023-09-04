@@ -27,7 +27,7 @@ function Prev() {
 
 function App() {
   return (
-    <div className="main">
+    <div>
       <Router path="/" component={Next} />
       <Router path="/prev" component={Prev} />
     </div>
