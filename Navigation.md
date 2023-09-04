@@ -2,8 +2,7 @@
 
 
 ```jsx
-import { Router } from "@unsetsoft/ryunix-navigation";
-import { Link } from "@unsetsoft/ryunix-navigation";
+import { Router,Link } from "@unsetsoft/ryunix-navigation";
 
 function Next() {
   return (
