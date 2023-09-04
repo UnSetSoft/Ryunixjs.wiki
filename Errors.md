@@ -26,7 +26,7 @@ Explanation: This is an error that can occur in some very rare cases. And it occ
 
 #### Outdated npx package
 
-`If you think that npx did not update the package correctly, try using the following command npx @unsetsoft/create-ryunix-app@latest get`
+If you think that npx did not update the package correctly, try using the following command `npx @unsetsoft/create-ryunix-app@latest get`
 
 Explanation: npx can detect that the current version is the latest and not show you that there is an update.
 
