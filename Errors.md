@@ -16,7 +16,7 @@ function App() {
 export default App;
 ```
 
-Note: Fragments is not supported in Ryunix, instead it uses the html tags 
+Note: Fragments is not supported in Ryunix, instead it uses the html tags. This error can also be caused if you install a package that was originally created for React.
 
 
 ### CRA
