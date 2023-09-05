@@ -1,3 +1,24 @@
+### React is not defined
+
+This error is caused by babel's React presets and React plugins not finding React. Usually this error occurs when trying to use Fragments in any of the files supported by Ryunix.
+
+
+Fragments:
+```jsx
+function App() {
+  return (
+    <>
+      <div></div>
+    </>
+  );
+}
+
+export default App;
+```
+
+Note: Fragments is not supported in Ryunix, instead it uses the html tags 
+
+
 ### CRA
 
 #### Spawn
