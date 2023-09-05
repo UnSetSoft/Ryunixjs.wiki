@@ -1,3 +1,35 @@
+### useEffect
+
+useEffect can have problems if used with useStore, it is recommended to use it inside another function that fulfills a valid objective. For example:
+
+```jsx
+import { useEffect, useStore } from "@unsetsoft/ryunixjs";
+
+const App = () =>{
+  const [data, setData] = useStore({});
+
+  const getData = async () => {
+    await fetch("https://jsonplaceholder.typicode.com/todos/1")
+      .then((response) => response.json())
+      .then((json) => setData(json));
+  };
+
+  useEffect(() => {
+    getData();
+  }, []);
+
+  // ...
+}
+```
+
+and wrong use would be:
+```jsx
+useEffect(()=> {
+  setData({message: "hello world"})
+},[])
+```
+Note: other related problems may be to use [setTimeout, setInterval, etc]. which can cause malfunctions at a certain point, and this problem is also valid for useStore.
+
 ### React is not defined
 
 This error is caused by babel's React presets and React plugins not finding React. Usually this error occurs when trying to use Fragments in any of the files supported by Ryunix.
