@@ -1,0 +1,3 @@
+Nightly releases are early versions that may have new features or fix some bugs. These releases are not stable and will probably not run or may give some bugs.
+
+If you want to test the latest nightly version you can use `npx @unsetsoft/create-ryunix-app@latest --branch dev`this will install the latest nightly version using the "dev" branch. However, if there are updates to the nightly version and you already have a project created you can use `npm i @unsetsoft/ryunixjs@nightly` to update your project to the latest nightly version.
