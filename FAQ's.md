@@ -11,4 +11,7 @@ Doing so would take a long time, and there is still a lot I don't know about how
 Ryunix does not support React, react functions or Hook will not work if you import it into Ryunix.
 
 ### Can I modify the webpack.config.js file?
-Unfortunately it is not possible
+Unfortunately it is not possible. but you can use these webpack enabled commands
+
+- port: `dev: "ryunix server --port 8080"`
+- open on browser: `dev: "ryunix server --browser"`
