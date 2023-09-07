@@ -1,13 +1,13 @@
 # Ryunix
-* [Home][home]
-* [Hooks][hooks]
-* [APIs][apis]
-* [Addons][addons]
+## [Home][home]
+## [Hooks][hooks]
+## [APIs][apis]
+## [Addons][addons]
 
 # Others
-* [FAQ's][faqs]
-* [Nightly][nightly]
-* [Troubleshooting][troubleshooting]
+## [FAQ's][faqs]
+## [Nightly][nightly]
+## [Troubleshooting][troubleshooting]
 
 [home]: https://github.com/UnSetSoft/Ryunixjs/wiki/Home
 [hooks]: https://github.com/UnSetSoft/Ryunixjs/wiki/Hooks
