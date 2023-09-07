@@ -1,4 +1,4 @@
-### useContext
+# useContext
 
 ```jsx
 import { useContext } from "@unsetsoft/ryunixjs";
@@ -16,7 +16,7 @@ const Next = () => {
 export default Next;
 ```
 
-### useEffect
+# useEffect
 
 ```jsx
 import { useEffect } from "@unsetsoft/ryunixjs";
@@ -34,7 +34,7 @@ function App() {
 export default App;
 ```
 
-### useStore
+# useStore
 
 ```jsx
 import { useStore } from "@unsetsoft/ryunixjs";
