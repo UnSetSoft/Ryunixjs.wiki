@@ -1,3 +1,21 @@
+## useContext
+
+```jsx
+import { useContext } from "@unsetsoft/ryunixjs";
+import Context from "./Context"
+const Next = () => {
+  const { message, setMessage } = useContext(Context);
+
+  const messageHandle = () => setMessage("Hello world");
+  return (
+    <div>
+      {message} <button onClick={messageHandle}>Set Message</button>
+    </div>
+  );
+};
+export default Next;
+```
+
 ### useEffect
 
 ```jsx
