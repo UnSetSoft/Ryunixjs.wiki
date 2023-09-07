@@ -1,4 +1,4 @@
-### useEffect
+# useEffect
 
 useEffect can have problems if used with useStore, it is recommended to use it inside another function that fulfills a valid objective. For example:
 
@@ -30,7 +30,7 @@ useEffect(()=> {
 ```
 Note: other related problems may be to use [setTimeout, setInterval, etc]. which can cause malfunctions at a certain point, and this problem is also valid for useStore.
 
-### React is not defined
+# React is not defined
 
 This error is caused by babel's React presets and React plugins not finding React. Usually this error occurs when trying to use Fragments in any of the files supported by Ryunix.
 
@@ -51,9 +51,9 @@ export default App;
 Note: Fragments is not supported in Ryunix, instead it uses the html tags. This error can also be caused if you install a package that was originally created for React.
 
 
-### CRA
+# CRA (create-ryunix-app)
 
-#### Spawn
+## Spawn
 
 ```
 node:events:492
