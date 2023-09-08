@@ -56,7 +56,7 @@ function App() {
 }
 
 ```
-The style attribute is not supported and Ryunix will not render it.
+The style attribute is not supported on fragments and Ryunix will not render it.
 
 ## Important notes
 
