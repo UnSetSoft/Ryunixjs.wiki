@@ -1,3 +1,7 @@
+# PNPM
+
+The pnpm manager is not supported, since it generates node_modules differently than npm, yarn bun.
+
 # useEffect
 
 useEffect can have problems if used with useStore, it is recommended to use it inside another function that fulfills a valid objective. For example:
