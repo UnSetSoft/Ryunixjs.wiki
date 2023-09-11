@@ -1,3 +1,37 @@
+# Navigation
+
+```jsx
+import { Router, Navigate } from "@unsetsoft/ryunixjs";
+function Next() {
+  return (
+    <div>
+      <h1>Next</h1>
+      <Navigate to="/" label="home" className="button" />
+    </div>
+  );
+}
+
+function Prev() {
+  return (
+    <div>
+      <h1>Home</h1>
+      <Navigate to="/next" className="button" label="next" />
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <div className="main">
+      <Router path="/" component={Prev} />
+      <Router path="/next" component={Next} />
+    </div>
+  );
+}
+
+export default App;
+```
+
 # Div Fragment
 
 Div fragment will allow to work without using explicitly `<div>`. Now you can use `<></>, Ryunix.Fragments, Fragments`.
