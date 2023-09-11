@@ -1,4 +1,4 @@
-# Navigation
+# Navigation (deprecated)
 
 `yarn add @unsetsoft/ryunix-navigation`
 
