@@ -1,3 +1,48 @@
+# How can i add i18n?
+
+By default RyunixJS does not support it, but the [i18n-js](https://www.npmjs.com/package/i18n-js) package works perfectly well with Ryunix.
+
+```jsx
+import { useStore } from "@unsetsoft/ryunixjs";
+import { I18n } from "i18n-js";
+
+const i18n = new I18n({
+  en: {
+    hello: "Hi!",
+    message: "Edit App.ryx and save!",
+  },
+  es: {
+    hello: "Hola!",
+    message: "Edita App.ryx y guarda!",
+  },
+});
+
+i18n.defaultLocale = "en";
+
+function App() {
+  const [lang, setLang] = useStore("en");
+
+  i18n.locale = lang;
+
+  const language = (c) => {
+    setLang(c.target.value);
+  };
+
+  return (
+    <div className="main">
+      <h1>{i18n.t("hello")}</h1>
+      <select onChange={language}>
+        <option value="en">English</option>
+        <option value="es">Spanish</option>
+      </select>
+      <p>{i18n.t("message")}</p>
+    </div>
+  );
+}
+
+export default App;
+```
+
 # This uses React?
 Although it may seem like it, no. Ryunix does not use React.
 
