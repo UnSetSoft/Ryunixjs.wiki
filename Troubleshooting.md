@@ -81,7 +81,7 @@ Emitted 'error' event on ChildProcess instance at:
 ```
 Explanation: This is an error that can occur in some very rare cases. And it occurs when the directory or command does not exist. It can also be a child_process bug.
 
-# Outdated npx package
+# Outdated npx package (create-ryunix-app)
 
 If you think that npx did not update the package correctly, try using the following command `npx @unsetsoft/create-ryunix-app@latest get`
 
