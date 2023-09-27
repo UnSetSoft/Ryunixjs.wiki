@@ -19,3 +19,5 @@ module.exports = {
   publicDirectory: "test/public",
 };
 ```
+
+**Notes:** `buildDirectory` cannot be `buildDirectory:".ryunix"` if appDirectory and publicDirectory point to a subdirectory. it is required to point to the subdirectory.
